@@ -181,18 +181,38 @@ npm run build
 
 ## 📸 Screenshots
 
-> **Note to editor:** Replace the placeholders below with actual screenshots before submission.
+Here is a visual walk-through of the fully-functional SmartFinder Web Admin Interface:
 
-| Screen | Description |
-|---|---|
-| `screenshot-login.png` | Login page |
-| `screenshot-dashboard.png` | Admin dashboard with stat cards and pending items table |
-| `screenshot-items.png` | Item Management page showing item list and add-item form |
-| `screenshot-claims.png` | Claim Validation page with approve/reject/release workflow |
-| `screenshot-reports.png` | Reports page with analytics charts |
-| `screenshot-users.png` | User Management page (admin only) |
-| `screenshot-notifications.png` | Notification bell with unread count |
-| `screenshot-profile.png` | Profile page with edit and change password |
+### 🔐 1. Login Page
+![Login Page](screenshots/screenshot-login.png)
+
+### 📊 2. Admin Dashboard
+*Overview of pending posts requiring review, status statistics, and quick actions.*
+![Admin Dashboard](screenshots/screenshot-dashboard.png)
+
+### 📦 3. Item Management
+*Full CRUD for lost and found reports, showing item list view and the add-item form with predictive categories.*
+![Item Management](screenshots/screenshot-items.png)
+
+### 🤝 4. Claim Validation
+*Reviewing, validating, and managing the approval/rejection/release workflow for claimant requests.*
+![Claim Validation](screenshots/screenshot-claims.png)
+
+### 📈 5. Reports & Analytics
+*Interactive charts powered by FastAPI showing trends over time, item types, and resolution rates.*
+![Reports & Analytics](screenshots/screenshot-reports.png)
+
+### 👥 6. User Management
+*Admin-only view for creating, editing, and managing user/student accounts.*
+![User Management](screenshots/screenshot-users.png)
+
+### 🔔 7. Notifications
+*Real-time alert indicators showing pending reports and claims.*
+![Notifications](screenshots/screenshot-notifications.png)
+
+### 👤 8. Profile & Password Management
+*Admin profile management including personal info update and password change.*
+![Profile Settings](screenshots/screenshot-profile.png)
 
 ---
 
